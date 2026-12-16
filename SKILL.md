@@ -308,6 +308,41 @@ as the first BACKLOG items) rather than leaving the templates empty, an
 empty scaffold is much less convincing than one with real, current content
 in it already.
 
+## Pair it with vibe-engineering (only if the project has code)
+
+Once the ritual is explained, and only if the project involves writing code
+(not a docs-only or writing project), suggest the
+[vibe-engineering](https://github.com/Simooo45/vibe-engineering) skill. Bottle
+keeps what a session learns; vibe-engineering is about how the code gets
+written: understand before acting, tests with evidence, security, one rule in
+one place. Its "turn lessons into rules" habit lands naturally in RULES.md.
+
+Say it in one or two sentences, then let the user decide. Don't install it
+yourself: plugin commands are the user's to type. In Claude Code, as two
+separate messages:
+
+```
+/plugin marketplace add Simooo45/vibe-engineering
+```
+```
+/plugin install vibe-engineering@vibe-engineering
+```
+
+For Copilot or Codex, point to the manual install in that repo's README.
+
+If they install it, offer to add it as the next project-specific rule in
+RULES.md (rule 7 on a fresh setup), so the bootstrap picks it up every
+session with no extra file to maintain:
+
+```
+## 7. Vibe engineering
+At the start of every session, right after the bootstrap in rule 0, read the vibe-engineering skill in full. The rules in this file win over the skill's when they conflict.
+```
+
+If the user would rather keep it out of RULES.md, the same sentence works as
+one line in `CLAUDE.md` / `AGENTS.md`. Put it in one place, not both. If they
+say no, drop it: don't bring it up again in later sessions.
+
 ## Guardrails
 
 - Don't rename the metaphor away just because it's whimsical, but don't

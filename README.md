@@ -98,6 +98,10 @@ Call it with `/bottle` in Claude Code and Copilot, or `$bottle` in Codex. Or jus
 
 During setup the skill writes the "read these files first" rule into your project's instructions file: `CLAUDE.md` for Claude Code, `AGENTS.md` for Codex and Copilot. If you use more than one tool, keep the content in `AGENTS.md` and make `CLAUDE.md` a single line: `@AGENTS.md`.
 
+## Pairs well with
+
+- [Vibe engineering](https://github.com/Simooo45/vibe-engineering): good engineering habits for the code the agent writes. Bottle keeps what each session learns, and vibe engineering helps the code itself stay solid. If your project has code, bottle suggests it at the end of setup.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
