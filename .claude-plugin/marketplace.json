@@ -9,6 +9,7 @@
   "plugins": [
     {
       "name": "bottle",
+      "version": "1.0.3",
       "source": "./",
       "description": "Bootstrap a project with a small, file-based documentation system so Claude Code keeps context across session restarts."
     }
